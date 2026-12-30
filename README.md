@@ -27,6 +27,10 @@ A **PhoneInfoga cookbook** — phone-number OSINT from the command line. Second-
 
 Practitioners who research phone numbers through public sources.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
